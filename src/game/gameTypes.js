@@ -1,0 +1,10 @@
+export const GAME_START = 'GAME_START';
+export const GAME_TICK = 'GAME_TICK';
+export const GAME_SET_TIME_LIMIT = 'GAME_SET_TIME_LIMIT';
+export const GAME_SHUFFLE = 'GAME_SHUFFLE';
+export const GAME_MOVE_TILE = 'GAME_MOVE_TILE';
+export const GAME_WIN = 'GAME_WIN';
+export const GAME_LOSE = 'GAME_LOSE';
+export const GAME_RESET = 'GAME_RESET';
+export const GAME_AUTO_SOLVE = 'GAME_AUTO_SOLVE';
+export const GAME_END = 'GAME_END';
